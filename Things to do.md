@@ -3,15 +3,15 @@
 	- 47 deus ex alecosta
 	- 48 Lore relevant aftercare
 	- 49 it's dangerous to go alone, take this
-	- ? t of ship crunchery
+	- 50 Multiversal Drifting
 - Weird episodes
-	- 34.5 is everyone present but only 20min long
 	- 39A dear friend daughter was Tilly downtime in cat court
 	- 39B Alecosta ""
 	- 39C  Wren ""
 - fill in [[broken links output]]
 - all of #TODO <- click me
-- 
+- The Lyn's Pride meant to be in the air for 1 week, how long has it been?
+	- We slept once on the Lyns Pride
 
 # Photos for later
 [[Leanne Terris]]

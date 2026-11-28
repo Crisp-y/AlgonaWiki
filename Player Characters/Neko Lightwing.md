@@ -1,6 +1,6 @@
 # Description
 - Half-orc
-- From the Astraphate
+- From the[[Drake Astraphate]] 
 
 # Connections
 - [[Lord Amut]]

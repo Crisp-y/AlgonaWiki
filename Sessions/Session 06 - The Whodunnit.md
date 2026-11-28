@@ -56,7 +56,7 @@ Players: [[Wren Littlefoot]], [[Renée Lightborn]], [[Neko Lightwing]]
 	- Says Tincap likes her alcohol, Captain is around more than normal, Felia struggles with authority
 	- No risk of mutiny because the crew owe Adelaide everything
 	- He would take down the ship by stealing Torm's credentials, hiding a bad feedback loop in the night
-	- Neko seems to imply they've met, Clover has been to the [[Astraphate]]
+	- Neko seems to imply they've met, Clover has been to the [[Drake Astraphate]]
 	- Father is dead and he doesn't know his mother
 	- He rants about loyalty and how he is telling the truth because he doesn't want to die
 

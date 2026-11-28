@@ -24,7 +24,7 @@ Don't forget that creating the file from here may create the file in the wrong d
 - [[Johan "Skullcracker" Toriss]] in [[Sessions/Session 04 - Taking Off]], [[Sessions/Session 05 - The Game Begins]], [[Sessions/Session 06 - The Whodunnit]], [[Things to do]]
 - [[Torm Ironclaw]] in [[Sessions/Session 04 - Taking Off]], [[Sessions/Session 06 - The Whodunnit]], [[Sessions/Session 07 - The Lyn's Pride Celebrates]], [[Things to do]]
 - [[The Co-operative]] in [[Sessions/Session 06 - The Whodunnit]]
-- [[Astraphate]] in [[Sessions/Session 06 - The Whodunnit]]
+- [[Drake Astraphate]] in [[Sessions/Session 06 - The Whodunnit]]
 - [[Arthas Grey]] in [[Sessions/Session 08 - Adventure, and Snacks]], [[Sessions/Session 12 - Is the Greener Pastures]], [[Sessions/Session 15 - A Fair(l)y Good Deal]], [[Things to do]]
 - [[Sundry Stuff]] in [[Sessions/Session 08 - Adventure, and Snacks]], [[Sessions/Session 11 - Shopping Episode 1]], [[Sessions/Session 17 - Down the Garden Path]]
 - [[Commander Reyer]] in [[Sessions/Session 09 - Gritty Fantasticism]], [[Sessions/Session 11 - Shopping Episode 1]]

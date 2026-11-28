@@ -21,7 +21,7 @@
 21. We explore the mechanics and workings behind the scenes of the Deep Garden
 22. The overseer is freed from corruption via spider construct combat
 23. Debrief with the overseer and establishing some business contracts
-	1. A couple 1-on-1 sessions in the Deep Garden
+	1. Alecosta and Wren 1-on-1 sessions in the Deep Garden
 24. We have some new looks, debrief with Leanne and the trading companies
 25. The team work on their own interests in their downtime
 26. A pleasant meal, and 2 job assignments
@@ -32,9 +32,18 @@
 31. The team reunite, win the case and get summoned by Muta
 32. We learn of the possible attack on the expo and make our plans
 33. We gather reinforcements and find the square's security wanting
-	1. A 1-on-1 session
+	1. Tilly 1-on-1 session
 34. Grey steals some helpful documents and pink shenanigans occur
 	1. Short episode - we read the documents
 35. We investigate and clear some of the warehouses of supplies ahead of the expo
 36. The expo begins and we start investigating the projects
-37. 
+37. We continue analysing the projects
+38. The attack begins and we fight back
+39. The group awake in the cat dimension and get to talk to the Queen
+	1. Tilly, Alecosta, and Wren have 1-on-1 sessions
+40. We return to the Deep Garden and are given a recount of 3 weeks of events by Lyn's Share staff
+41. On return to the Lyn's Pride, we learn of the rise of the Heirs of the Mist
+42. Alecosta resolves things in the Deep Garden, and the Lyn's Pride is attacked by pirates
+43. We manage to reach the pirate airship and survive combat until Clover shows up
+44. We fight with Clover (this session is later retconned)
+45. 

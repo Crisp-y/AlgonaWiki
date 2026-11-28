@@ -19,7 +19,7 @@ Players: [[Wren Littlefoot]], [[Renée Lightborn]], [[Neko Lightwing]]
 	- Indicates that I needed to go somewhere private
 	- Not a full appearance, but warned that something will happen when no one nearby
 		- Warned a tall angry lady but she didn't do anything
-		- !! IS THIS IOMADAE?
+		- #Theory  IS THIS IOMADAE?
 	- She can talk to Wren due to the mana, but the circles she moves in restrict it
 - Renée and I both acknowledge we got a message (but Renée wasn't in privacy so didn't receive full message)
 

@@ -3,7 +3,7 @@ Players: [[Wren Littlefoot]], [[Renée Lightborn]], [[Alecosta]], [[Tilly]]
 # Key Events
 - We have to wait a long time at [[Mana Corps]] HQ for [[Adelaide Pierce]] who doesn't look good
 - First mention of the name [[Heirs of the Mist]] who are well-funded and well-connected
-	- !! [[Adelaide Pierce]] seems to imply she isn't from the aerocontinents? Connection to the heirs or just another person out of place?
+	- #Theory  [[Adelaide Pierce]] seems to imply she isn't from the aerocontinents? Connection to the heirs or just another person out of place?
 - We discuss the risk of attacking [[Council City]]'s levitation engine
 - We try to plot out the companies and jobs which are 2-2.5 miles from the plaza but not too far away and don't make a specific shape
 - We make note of some of the riskiest projects at the expo

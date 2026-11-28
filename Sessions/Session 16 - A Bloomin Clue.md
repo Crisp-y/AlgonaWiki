@@ -7,7 +7,7 @@ Players: [[Wren Littlefoot]], [[Renée Lightborn]], [[Alecosta]]
 - // Alecosta and Leanne bargain, agreeing to protect Alecosta and her join Mana Corp for
 	- Archive access and talk to Empress of [[Trytal Empire]]
 	- Direction to the [[Deep Garden]]
-	- Show Leanne a mithril badge !! now know part of [[Hunters of Seliae]]
+	- Show Leanne a mithril badge #Theory now know part of [[Hunters of Seliae]]
 - Dismiss jobs of clearing [[Neko Lightwing]]'s name, and finding [[Willow Root Trading Company]] employees to research [[Clover]]
 - Find [[Torag]] and [[Mikhail]] at the warehouse, hadn't known something was wrong
 	- Torag asks if Alecosta is Soyhi or Seliae

@@ -1,6 +1,10 @@
+#Theory The Page
 - Renée's pirates from episode 0
 - Attack on the [[Mana Corps]] with crystals
 	- [[Heirs of the Mist]]
+	- Also claimed ownership of the convention attack
+	- Anti-ascent and mana corps
+	- New leader called "Admiral" who used to be a mana corps agent
 - [[Clover]]'s whole deal
 	- attacking [[The Lyn's Share Trading Company]]
 	- attacking [[Willow Root Trading Company]]
@@ -8,6 +12,8 @@
 	- breaking into [[Deep Garden]] to research the [[Wereravens]]
 	- Being celestial but not aasimar, seemed to hate [[Renée Lightborn]]
 	- has natural mana circuitry
+	- wanted to blow up the ship that attacked the Lyn's Pride because they "shouldn't have it yet"
+		- The ship is weird, very big so shouldn't be possible without heavy funding, modern design but truly massive amounts of material
 - [[Nightfeather Armada]] took credit for the threats before Clover's attacks
 - ? [[Neko Lightwing]]'s arrest?
 - [[The Earl King]] making a deal with [[Amalenia]] for the [[Deep Garden]]
@@ -20,5 +26,8 @@
 - Both [[Adelaide Pierce]] and [[Torag]] have mentioned things that seem odd
 	- Torag knew of seliae and soyhi which are gods forgotten by the knowing races/skybound people
 	- Adelaide implied she wasn't from the aerocontinents - citation needed
+- 
 - Tilly can be controlled or possessed and marked AUTPPC-01H
-	- !! is this the same H that Alecosta was summoned to in [[Session 21 - Lockstep Waltz]]
+	- #Theory  is this the same H that Alecosta was summoned to in [[Session 21 - Lockstep Waltz]]
+	- #Theory  Her spells were all scrambled in [[Session 38 - Battle Against Time]] and sure did Harvest and drained pure vitality
+	- 

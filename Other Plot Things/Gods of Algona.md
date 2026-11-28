@@ -14,6 +14,7 @@ Also all spellings are Crispy's best effort
 - God of betrayal
 - Master of secrets
 - Goddess of commerce
+	- Akenai, travel and trade and fair deals, despises predatory and backstabbing
 
 
 # Unknown
